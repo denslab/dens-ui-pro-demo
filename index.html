@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dens-UI Pro preview</title>
+    <meta name="description" content="Live preview of Dens-UI Pro: trading dashboard and data table. Synthetic data, not financial advice." />
+    <meta name="theme-color" content="#008c8d" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      try {
+        var t = new URLSearchParams(location.search).get("theme");
+        if (t !== "dark" && t !== "light") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        if (t === "dark") document.documentElement.classList.add("dark");
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/demo-Br1LFEGp.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/demo-CZPpP_Os.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
