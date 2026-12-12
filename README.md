@@ -4,9 +4,10 @@ Compiled preview of [Dens-UI Pro](https://dendense.github.io/dens-ui/#/pro), ser
 
 - `?view=trading` trading dashboard (default)
 - `?view=data-table` data table
-- `?view=trading-error` the error state
+- `?view=store`, `mail`, `files`, `music`, `streaming` app templates
+- add `-error` to a view (e.g. `?view=store-error`) for its error state
 
-Synthetic prices and trades. Not financial advice.
+Synthetic prices and trades. Not financial advice. Sample people, shops, artists and titles are fictional; the audio and video were synthesised for Dens-UI.
 
 Dens-UI Pro preview build v0.1.0. Copyright (c) 2026 Denslab. All rights reserved.  
 This is a compiled preview, not open source. It is not covered by the MIT license of Dens-UI.  
