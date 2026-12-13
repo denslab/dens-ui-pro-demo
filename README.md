@@ -4,6 +4,8 @@ Compiled preview of [Dens-UI Pro](https://dendense.github.io/dens-ui/#/pro), ser
 
 - `?view=trading` trading dashboard (default)
 - `?view=data-table` data table
+- `?view=forms` form kit: combobox, multi-select, tag input, date pickers, OTP, number and masked inputs, range slider, stepper
+- `?view=kit` interaction kit: sheet, toast, context menu, upload queue, hotkeys, animated tabs, number flow
 - `?view=store`, `mail`, `files`, `music`, `streaming` app templates
 - add `-error` to a view (e.g. `?view=store-error`) for its error state
 
