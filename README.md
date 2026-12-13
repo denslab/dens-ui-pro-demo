@@ -4,8 +4,11 @@ Compiled preview of [Dens-UI Pro](https://dendense.github.io/dens-ui/#/pro), ser
 
 - `?view=trading` trading dashboard (default)
 - `?view=data-table` data table
+- `?view=workspace` workspace kit: app shell, data grid with 100,000 rows, settings pages and a notification center
+- `?view=ai` AI kit: AI chat with streamed replies, and a command palette (Cmd/Ctrl+K)
 - `?view=forms` form kit: combobox, multi-select, tag input, date pickers, OTP, number and masked inputs, range slider, stepper
 - `?view=kit` interaction kit: sheet, toast, context menu, upload queue, hotkeys, animated tabs, number flow
+- `?view=chat` AI Chat app: assistant app with a conversation sidebar, model picker, command palette and settings
 - `?view=store`, `mail`, `files`, `music`, `streaming` app templates
 - add `-error` to a view (e.g. `?view=store-error`) for its error state
 
