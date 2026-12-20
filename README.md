@@ -6,6 +6,9 @@ Compiled preview of [Dens-UI Pro](https://dendense.github.io/dens-ui/#/pro), ser
 - `?view=data-table` data table
 - `?view=workspace` workspace kit: app shell, data grid with 100,000 rows, settings pages and a notification center
 - `?view=ai` AI kit: AI chat with streamed replies, and a command palette (Cmd/Ctrl+K)
+- `?view=controls` controls kit: action, copy and split buttons, checkbox group, choice cards, segmented control, async switch, password input, confirm flow, filter menu
+- `?view=display` display set: expandable cards, a swipeable card stack, auto skeleton and a virtualised masonry feed
+- `?view=navbar` smart navbar: hides on scroll down, condenses after the hero, marks the section in view
 - `?view=forms` form kit: combobox, multi-select, tag input, date pickers, OTP, number and masked inputs, range slider, stepper
 - `?view=kit` interaction kit: sheet, toast, context menu, upload queue, hotkeys, animated tabs, number flow
 - `?view=effects` effects kit: halftone dots, halftone CMYK, image dithering, dither field and dot grid (shaders modified from Paper Shaders, Apache-2.0, https://shaders.paper.design)
