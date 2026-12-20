@@ -9,7 +9,7 @@ Compiled preview of [Dens-UI Pro](https://dendense.github.io/dens-ui/#/pro), ser
 - `?view=forms` form kit: combobox, multi-select, tag input, date pickers, OTP, number and masked inputs, range slider, stepper
 - `?view=kit` interaction kit: sheet, toast, context menu, upload queue, hotkeys, animated tabs, number flow
 - `?view=effects` effects kit: halftone dots, halftone CMYK, image dithering, dither field and dot grid (shaders modified from Paper Shaders, Apache-2.0, https://shaders.paper.design)
-- `?view=dither-sphere` a bare Dither Field (Signal preset), shown on the docs home page in Pro Mode
+- `?view=dither-sphere` a bare Dither Field (Signal preset) with no background, shown on the docs home page in Pro Mode
 - `?view=chat` AI Chat app: assistant app with a conversation sidebar, model picker, command palette and settings
 - `?view=store`, `mail`, `files`, `music`, `streaming` app templates
 - add `-error` to a view (e.g. `?view=store-error`) for its error state
